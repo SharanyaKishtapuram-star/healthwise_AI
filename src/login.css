@@ -1,0 +1,182 @@
+/* RESET */
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; font-family: Inter, sans-serif; }
+body { background: #f1f6f8; }
+
+/* MAIN LAYOUT */
+.lp-root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(90deg, #f3f7f9, #f6f9fa);
+  padding: 40px 20px;
+}
+
+/* CARD */
+.lp-card {
+  width: 520px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 56px 48px 40px;
+  box-shadow: 0 28px 70px rgba(20, 30, 60, 0.10);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  position: relative;
+}
+
+/* LOGO */
+.lp-logo-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: -58px;
+}
+.lp-logo-badge {
+  width: 110px;
+  height: 110px;
+  border-radius: 100%;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 20px 45px rgba(18, 24, 40, 0.10);
+}
+
+/* TITLE */
+.lp-title {
+  font-size: 32px;
+  font-weight: 500; /* MEDIUM FONT */
+  text-align: center;
+  color: #0f1724;
+  margin-top: 10px;
+}
+
+/* SUBTITLE */
+.lp-sub {
+  text-align: center;
+  color: #6f7b89;
+  font-size: 16px;
+  margin-top: -4px;
+  margin-bottom: 10px;
+}
+
+/* FORM */
+.lp-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* spaced nicely */
+  margin-top: 8px;
+}
+
+/* GOOGLE BUTTON */
+.lp-google {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(20, 30, 60, 0.08);
+  background: white;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* OR SEPARATOR */
+.lp-or {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: -4px;
+}
+.lp-line {
+  height: 1px;
+  flex-grow: 1;
+  background: #e1e6eb;
+}
+.lp-or-text {
+  font-size: 13px;
+  font-weight: 600;
+  color: #9aa3b2;
+}
+
+/* LABELS */
+.lp-label {
+  font-size: 14px;
+  color: #1f2c3d;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+/* INPUT FIELDS */
+.lp-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(20, 30, 60, 0.08);
+  background: #fff;
+}
+.lp-left {
+  width: 22px;
+  display: flex;
+  justify-content: center;
+  color: #9aa3b2;
+}
+.lp-input input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 15px;
+  color: #1f2c3d;
+}
+.lp-input input::placeholder {
+  color: #b6c1c9;
+  font-weight: 500;
+}
+
+/* SIGN-IN BUTTON */
+.lp-signin {
+  margin-top: 6px;
+  background: #0f1724;
+  color: white;
+  border: none;
+  font-size: 17px;
+  font-weight: 700;
+  padding: 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 16px 30px rgba(15, 23, 36, 0.18);
+}
+
+/* FOOTER */
+.lp-footer-links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+  padding-top: 6px;
+}
+.lp-link {
+  font-size: 14px;
+  color: #8591a0;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+.lp-link strong {
+  color: #0f1724;
+}
+
+/* RESPONSIVE */
+@media (max-width: 560px) {
+  .lp-card {
+    width: 90%;
+    padding: 40px 26px;
+  }
+  .lp-title {
+    font-size: 26px;
+  }
+}

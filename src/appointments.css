@@ -1,0 +1,131 @@
+.ap-root {
+  padding: 40px;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* HEADER */
+.ap-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ap-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.ap-header p {
+  color: #64748B;
+  font-size: 15px;
+}
+
+.ap-primary-btn {
+  background: #4F6EF7;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* STATS */
+.ap-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.ap-stat-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+}
+
+.ap-stat-card h3 {
+  font-size: 24px;
+  margin: 0;
+}
+
+.ap-stat-card span {
+  color: #64748B;
+  font-size: 14px;
+}
+
+.ap-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.ap-icon.blue { background: #E0E7FF; }
+.ap-icon.green { background: #DCFCE7; }
+.ap-icon.purple { background: #F3E8FF; }
+
+/* CARD */
+.ap-card {
+  margin-top: 40px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+}
+
+.ap-card-header {
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.ap-title {
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ap-filters span {
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  color: #64748B;
+}
+
+.ap-filters .active {
+  background: #F1F5F9;
+  color: #000;
+}
+
+/* EMPTY STATE */
+.ap-empty {
+  padding: 80px 0;
+  text-align: center;
+  color: #94A3B8;
+}
+
+.ap-empty-icon {
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+
+.ap-outline-btn {
+  margin-top: 16px;
+  padding: 12px 24px;
+  border-radius: 10px;
+  border: 1px solid #E5E7EB;
+  background: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}

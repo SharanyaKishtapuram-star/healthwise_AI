@@ -1,0 +1,135 @@
+.ba-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+.ba-modal {
+  width: 560px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.ba-modal h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* Sections */
+.ba-section {
+  margin-bottom: 18px;
+}
+
+.ba-section label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #0F172A;
+}
+
+.ba-section input,
+.ba-section select,
+.ba-section textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #E5E7EB;
+  font-size: 14px;
+}
+
+.ba-section textarea {
+  height: 90px;
+  resize: none;
+}
+
+/* Type cards */
+.ba-type-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.ba-type-card {
+  border: 2px solid #E5E7EB;
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  gap: 14px;
+  cursor: pointer;
+  align-items: center;
+}
+
+.ba-type-card.active {
+  border-color: #4F6EF7;
+  background: #F1F5FF;
+}
+
+.ba-type-card strong {
+  display: block;        /* makes Telemedicine go to its own line */
+}
+
+.ba-type-card span {
+  display: block;        /* moves subtitle to next line */
+  font-size: 13px;
+  color: #64748B;
+  margin-top: 2px;
+}
+
+
+.ba-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ba-icon.blue {
+  background: #4F6EF7;
+  color: #fff;
+}
+
+.ba-icon.gray {
+  background: #E5E7EB;
+}
+
+/* Row */
+.ba-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+/* Actions */
+.ba-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+}
+
+.ba-cancel {
+  background: #fff;
+  border: 1px solid #E5E7EB;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ba-primary {
+  background: #A5B4FC;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+}
