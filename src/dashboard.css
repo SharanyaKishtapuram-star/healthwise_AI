@@ -6,17 +6,19 @@
 .dw-root {
   display: flex;
   min-height: 100vh;
-  background: #efefe3;
+  background: #F6F8FB;
 }
 
 /* SIDEBAR */
+
 .dw-sidebar {
   width: 260px;
-  background: #efefe3;
+  background: linear-gradient(180deg,#5f8f8b,#8FA6A4);
   padding: 24px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  border-radius: 20px;
 }
 
 .dw-brand {
@@ -29,8 +31,8 @@
   width: 52px;
   height: 52px;
   border-radius: 14px;
-  background: linear-gradient(135deg, #5b7cfa, #8a5cff);
-  color: #fff;
+  background: linear-gradient(135deg,#5f8f8b,#8FA6A4);
+  color: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -39,12 +41,12 @@
 
 .dw-title {
   font-weight: 700;
-  color: #4f46e5;
+  color: #ffffff;
 }
 
 .dw-sub {
   font-size: 11px;
-  color: #9aa3b2;
+  color: #E7F1F0;
 }
 
 .dw-nav {
@@ -54,14 +56,19 @@
 .dw-nav-item {
   padding: 12px 16px;
   border-radius: 12px;
-  color: #64748b;
+  color: #F1F5F9;
   font-weight: 600;
   cursor: pointer;
+  transition: 0.2s;
+}
+
+.dw-nav-item:hover {
+  background: rgba(255,255,255,0.15);
 }
 
 .dw-nav-item.active {
-  background: #eef2ff;
-  color: #4f46e5;
+  background: rgba(255,255,255,0.25);
+  color: #ffffff;
 }
 
 .dw-sidebar-footer {
@@ -74,7 +81,7 @@
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #5b7cfa, #8a5cff);
+  background: linear-gradient(135deg,#5f8f8b,#8FA6A4);
   color: #fff;
   display: flex;
   align-items: center;
@@ -82,6 +89,7 @@
 }
 
 /* MAIN */
+
 .dw-main {
   flex: 1;
   padding: 24px 36px;
@@ -97,13 +105,14 @@
   width: 420px;
   padding: 14px;
   border-radius: 14px;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #E2E8F0;
+  background: #FFFFFF;
 }
 
 .dw-profile {
   width: 40px;
   height: 40px;
-  background: #4f46e5;
+  background: #5f8f8b;
   color: white;
   border-radius: 50%;
   display: flex;
@@ -112,30 +121,38 @@
 }
 
 /* BANNER */
+
 .dw-banner {
-  background: linear-gradient(90deg, #4f6ef7, #9b5cff);
+  background: linear-gradient(135deg,#5f8f8b,#8FA6A4);
   color: white;
   padding: 36px;
-  border-radius: 18px;
+  border-radius: 20px;
   margin-bottom: 30px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
 }
 
 /* QUICK ACTIONS */
+
 .dw-quick-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4,1fr);
   gap: 18px;
 }
 
 .dw-card {
-  background: white;
+  background: #FFFFFF;
   padding: 20px;
   border-radius: 16px;
-  box-shadow: 0 8px 30px rgba(0,0,0,0.04);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  transition: all 0.25s ease;
+}
+
+.dw-card:hover{
+  transform: translateY(-4px);
 }
 
 .dw-card span {
-  color: #4f46e5;
+  color: #5f8f8b;
   font-weight: 600;
   cursor: pointer;
 }
@@ -147,14 +164,15 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #f5f7ff;
+  background: #E7F1F0;
   margin-bottom: 12px;
 }
 
 /* STATS */
+
 .dw-stats-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4,1fr);
   gap: 18px;
   margin: 30px 0;
 }
@@ -163,35 +181,38 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  background: #fff;
+  background: #FFFFFF;
   padding: 20px;
   border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
 }
 
 .dw-stat strong {
   font-size: 28px;
+  color:#2E3A39;
 }
 
 /* BOTTOM GRID */
+
 .dw-bottom-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3,1fr);
   gap: 18px;
   margin-top: 24px;
 }
 
 .dw-large-card {
-  background: #fff;
+  background: #FFFFFF;
   border-radius: 18px;
   padding: 24px;
-  box-shadow: 0 12px 40px rgba(18,24,40,0.04);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
   display: flex;
   flex-direction: column;
 }
 
 .dw-large-title {
   font-weight: 800;
-  color: #111827;
+  color: #2E3A39;
   font-size: 18px;
   margin-bottom: 16px;
 }
@@ -202,6 +223,7 @@
 }
 
 /* DONUT */
+
 .dw-donut {
   display: flex;
   flex-direction: column;
@@ -216,13 +238,13 @@
 
 .circle-bg {
   fill: none;
-  stroke: #eef2f7;
+  stroke: #E2E8F0;
   stroke-width: 3.8;
 }
 
 .circle {
   fill: none;
-  stroke: #4ade80;
+  stroke: #5f8f8b;
   stroke-width: 3.8;
   stroke-linecap: round;
   transform: rotate(-90deg);
@@ -232,24 +254,25 @@
 .chart-text {
   font-size: 8px;
   font-weight: 800;
-  fill: #111827;
+  fill: #2E3A39;
   text-anchor: middle;
 }
 
 .dw-score-label {
   margin-top: -6px;
   font-weight: 600;
-  color: #64748b;
+  color: #6B7C7B;
 }
 
 .dw-score-sub {
   margin-top: 16px;
   font-size: 14px;
-  color: #6b7280;
+  color: #6B7C7B;
   text-align: center;
 }
 
 /* UPCOMING APPOINTMENTS */
+
 .dw-appointments-header {
   width: 100%;
   display: flex;
@@ -260,7 +283,7 @@
 .dw-view-all {
   font-size: 14px;
   font-weight: 600;
-  color: #4f46e5;
+  color: #5f8f8b;
   cursor: pointer;
 }
 
@@ -269,7 +292,7 @@
 }
 
 .dw-muted {
-  color: #94a3b8;
+  color: #8FA6A4;
   font-size: 14px;
   margin-bottom: 18px;
 }
@@ -277,8 +300,32 @@
 .dw-book-btn {
   padding: 10px 18px;
   border-radius: 10px;
-  border: 1px solid #e5e7eb;
-  background: #fff;
+  border: 1px solid #E2E8F0;
+  background: #FFFFFF;
   font-weight: 600;
   cursor: pointer;
+}
+
+.dw-book-btn:hover{
+  background:#E7F1F0;
+}
+
+.dw-profile-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dw-signout {
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid #E2E8F0;
+  background: #FFFFFF;
+  font-weight: 600;
+  cursor: pointer;
+  color: #EF4444;
+}
+
+.dw-signout:hover {
+  background: #FEE2E2;
 }

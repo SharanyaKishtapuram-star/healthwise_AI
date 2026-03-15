@@ -94,7 +94,138 @@
 }
 
 .ra-card span {
-  color: #2563eb;
+  color: #5f8f8b;
   font-weight: 600;
   cursor: pointer;
+}
+
+/* QUESTION PAGE */
+
+.ra-question-page{
+  padding:40px;
+  font-family:"Inter", system-ui, sans-serif;
+  background:#f8fafc;
+  min-height:100vh;
+  text-align:center;
+}
+
+.ra-question-page h1{
+  font-size:32px;
+  font-weight:700;
+  color:#0f172a;
+}
+
+.ra-question-page p{
+  color:#64748b;
+  margin-bottom:40px;
+}
+
+/* QUESTION CARD */
+
+.ra-question-card{
+  max-width:900px;
+  margin:auto;
+  background:white;
+  border-radius:20px;
+  padding:30px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* TOP SECTION */
+
+.ra-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.ra-top h3{
+  font-size:20px;
+  font-weight:700;
+}
+
+.ra-top span{
+  color:#64748b;
+}
+
+/* PROGRESS BAR */
+
+.ra-progress{
+  height:8px;
+  background:#e2e8f0;
+  border-radius:20px;
+  margin:20px 0 30px 0;
+  overflow:hidden;
+}
+
+.ra-progress-fill{
+  height:100%;
+  background:#5f8f8b;
+  transition:width .3s;
+}
+
+/* QUESTION TEXT */
+
+.ra-question-card h2{
+  font-size:24px;
+  text-align:left;
+  margin-bottom:20px;
+}
+
+/* INPUT FIELD */
+
+.ra-input{
+  width:100%;
+  padding:16px;
+  font-size:16px;
+  border-radius:12px;
+  border:2px solid #e2e8f0;
+  margin-bottom:20px;
+}
+
+/* OPTIONS */
+
+.ra-options{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.ra-option{
+  padding:16px;
+  border-radius:14px;
+  border:2px solid #e2e8f0;
+  text-align:left;
+  cursor:pointer;
+  transition:all .2s;
+}
+
+.ra-option:hover{
+  border-color:#5f8f8b;
+  background:#f1f5ff;
+}
+
+/* BUTTONS */
+
+.ra-actions{
+  margin-top:30px;
+  display:flex;
+  justify-content:space-between;
+}
+
+.ra-actions button{
+  padding:12px 20px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:15px;
+}
+
+.ra-actions button:first-child{
+  background:#f1f5f9;
+}
+
+.ra-actions .primary{
+  background:#5f8f8b;
+  color:white;
 }

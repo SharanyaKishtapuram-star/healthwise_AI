@@ -23,6 +23,7 @@
 }
 
 /* Sections */
+
 .ba-section {
   margin-bottom: 18px;
 }
@@ -40,7 +41,7 @@
   width: 100%;
   padding: 12px 14px;
   border-radius: 10px;
-  border: 1px solid #E5E7EB;
+  border: 1px solid #E2E8F0;
   font-size: 14px;
 }
 
@@ -50,6 +51,7 @@
 }
 
 /* Type cards */
+
 .ba-type-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -57,7 +59,7 @@
 }
 
 .ba-type-card {
-  border: 2px solid #E5E7EB;
+  border: 2px solid #E2E8F0;
   border-radius: 14px;
   padding: 16px;
   display: flex;
@@ -67,21 +69,20 @@
 }
 
 .ba-type-card.active {
-  border-color: #4F6EF7;
-  background: #F1F5FF;
+  border-color: #5f8f8b;
+  background: #E7F1F0;
 }
 
 .ba-type-card strong {
-  display: block;        /* makes Telemedicine go to its own line */
+  display: block;
 }
 
 .ba-type-card span {
-  display: block;        /* moves subtitle to next line */
+  display: block;
   font-size: 13px;
   color: #64748B;
   margin-top: 2px;
 }
-
 
 .ba-icon {
   width: 42px;
@@ -92,16 +93,19 @@
   justify-content: center;
 }
 
+/* Icon colors */
+
 .ba-icon.blue {
-  background: #4F6EF7;
+  background: #5f8f8b;
   color: #fff;
 }
 
 .ba-icon.gray {
-  background: #E5E7EB;
+  background: #E7F1F0;
 }
 
 /* Row */
+
 .ba-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -109,6 +113,7 @@
 }
 
 /* Actions */
+
 .ba-actions {
   display: flex;
   justify-content: space-between;
@@ -117,15 +122,19 @@
 
 .ba-cancel {
   background: #fff;
-  border: 1px solid #E5E7EB;
+  border: 1px solid #E2E8F0;
   padding: 12px 24px;
   border-radius: 10px;
   font-weight: 600;
   cursor: pointer;
 }
 
+.ba-cancel:hover {
+  background: #E7F1F0;
+}
+
 .ba-primary {
-  background: #A5B4FC;
+  background: linear-gradient(135deg,#5f8f8b,#8FA6A4);
   border: none;
   padding: 12px 24px;
   border-radius: 10px;

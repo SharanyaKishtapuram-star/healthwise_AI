@@ -14,6 +14,9 @@ export default function AIDiagnosis() {
   const [age, setAge] = useState(0);
   const [gender, setGender] = useState("");
   const [notes, setNotes] = useState("");
+  const [result, setResult] = useState("");
+const [loading, setLoading] = useState(false);
+
 
   const symptoms = [
     "Headache","Fever","Cough","Fatigue","Nausea","Dizziness","Chest Pain",
@@ -40,6 +43,43 @@ export default function AIDiagnosis() {
 
   const severityColor =
     severity <= 3 ? "#22C55E" : severity <= 6 ? "#F59E0B" : "#EF4444";
+const handleDiagnosis = async () => {
+  console.log("BUTTON CLICKED");
+  try {
+    setLoading(true);
+
+    const response = await fetch("http://localhost:5000/diagnose", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      bbody: JSON.stringify({
+  symptoms: selectedSymptoms,
+  duration: duration,
+  severity: severity,
+  age: age,
+  gender: gender,
+  notes: notes,   // ✅ add this
+}),
+    });
+
+   const data = await response.json();
+
+if (data.success) {
+  setResult(data.result);
+} else {
+  setResult("Something went wrong. Please try again.");
+}
+
+setStep(3);
+
+
+  } catch (error) {
+    console.error(error);
+  } finally {
+    setLoading(false);
+  }
+};
 
   return (
     <div style={{ padding: 40, background: "#F6F8FB", minHeight: "100vh" }}>
@@ -70,7 +110,7 @@ export default function AIDiagnosis() {
         {step === 1 && (
           <>
             <h3 style={cardTitle}>
-              <span style={{ color: "#4F6EF7" }}>🩺</span>
+              <span style={{ color: "#8FA6A4" }}>🩺</span>
               What symptoms are you experiencing?
             </h3>
 
@@ -192,7 +232,7 @@ export default function AIDiagnosis() {
       width: "100%",
       padding: "14px 16px",
       borderRadius: 16,
-      border: "2px solid #4F6EF7",
+      border: "2px solid #788d8b",
       outline: "none",
       fontSize: 18,
     }}
@@ -217,12 +257,54 @@ export default function AIDiagnosis() {
               style={{ ...inputStyle, height: 100, marginTop: 20 }}
             />
 
-            <div style={{ display: "flex", justifyContent: "space-between", marginTop: 30 }}>
-              <button style={secondaryBtn} onClick={() => setStep(1)}>Back</button>
-              <button style={primaryBtn}>Get Diagnosis ✨</button>
-            </div>
+           <div style={{ display: "flex", justifyContent: "space-between", marginTop: 30 }}>
+  <button
+    style={secondaryBtn}
+    onClick={() => setStep(1)}
+  >
+    Back
+  </button>
+
+  <button
+    style={primaryBtn}
+    onClick={handleDiagnosis}
+  >
+    {loading ? "Analyzing..." : "Get Diagnosis ✨"}
+  </button>
+</div>
+
           </>
         )}
+        
+{/* ---------------- STEP 3 ---------------- */}
+{step === 3 && (
+  <>
+    <h3 style={cardTitle}>🧾 AI Diagnosis Result</h3>
+
+    <div
+      style={{
+        marginTop: 20,
+        padding: 20,
+        borderRadius: 12,
+       background: "#E7F1F0",
+      color:"#1F3F3C",
+        whiteSpace: "pre-line"
+      }}
+    >
+      {loading ? "Analyzing..." : result}
+    </div>
+
+    <div style={{ marginTop: 30 }}>
+      <button
+        style={secondaryBtn}
+        onClick={() => setStep(1)}
+      >
+        Start Over
+      </button>
+    </div>
+  </>
+)}
+
       </div>
     </div>
   );
@@ -232,7 +314,7 @@ export default function AIDiagnosis() {
 
 const iconStyle = {
   width: 64, height: 64, borderRadius: 16,
-  background: "linear-gradient(135deg,#4F6EF7,#8B5CF6)",
+ background: "linear-gradient(135deg,#5f8f8b,#8FA6A4)",
   display: "flex", alignItems: "center", justifyContent: "center",
   color: "#fff", fontSize: 32
 };
@@ -246,8 +328,8 @@ const Step = ({ label, active, number }) => (
   <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
     <div style={{
       width: 36, height: 36, borderRadius: "50%",
-      background: active ? "#4F6EF7" : "#E5E7EB",
-      color: active ? "#fff" : "#94A3B8",
+      background: active ? "#5f8f8b" : "#E5E7EB",
+      color: active ? "#fff" : "#273c5a",
       display: "flex", alignItems: "center", justifyContent: "center",
       fontWeight: 700
     }}>{number}</div>
@@ -272,7 +354,7 @@ const chipWrap = { display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 12 }
 const chip = {
   display: "flex", alignItems: "center", gap: 8,
   padding: "6px 14px", borderRadius: 20,
-  background: "#EEF2FF", color: "#4F6EF7"
+  background: "#E7F1F0", color: "#5f8f8b"
 };
 
 const chipClose = { cursor: "pointer", fontWeight: 700 };
@@ -298,16 +380,16 @@ const buttonGrid = { display: "flex", flexWrap: "wrap", gap: 10 };
 const symptomBtn = (active) => ({
   padding: "8px 14px",
   borderRadius: 10,
-  border: active ? "2px solid #4F6EF7" : "1px solid #E2E8F0",
-  background: active ? "#EEF2FF" : "#fff",
+  border: active ? "2px solid #5f8f8b" : "1px solid #E2E8F0",
+background: active ? "#E7F1F0" : "#fff",
   cursor: "pointer"
 });
 
 const durationBtn = (active) => ({
   padding: "10px 18px",
   borderRadius: 12,
-  border: active ? "2px solid #4F6EF7" : "1px solid #E2E8F0",
-  background: active ? "#EEF2FF" : "#fff",
+  border: active ? "2px solid #5f8f8b" : "1px solid #E2E8F0",
+background: active ? "#E7F1F0" : "#fff",
   fontWeight: 600
 });
 
@@ -317,7 +399,7 @@ const addBtn = {
 };
 
 const primaryBtn = {
-  background: "linear-gradient(135deg,#4F6EF7,#8B5CF6)",
+  background: "linear-gradient(135deg,#5f8f8b,#8FA6A4)",
   color: "#fff", padding: "12px 28px",
   borderRadius: 12, border: "none", fontWeight: 600
 };

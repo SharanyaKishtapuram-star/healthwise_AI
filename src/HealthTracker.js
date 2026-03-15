@@ -71,8 +71,8 @@ export default function HealthTracker() {
               onClick={() => setActiveTab(tab)}
               style={{
                 ...tabBtn,
-                background: activeTab === tab ? "#E0E7FF" : "#F1F5F9",
-                color: activeTab === tab ? "#4F6EF7" : "#64748B"
+                background: activeTab === tab ? "#E7F1F0" : "#F1F5F9",
+                color: activeTab === tab ? "#5f8f8b" : "#64748B"
               }}
             >
               {tab}
@@ -150,7 +150,7 @@ export default function HealthTracker() {
                     <strong style={{ fontSize: 18 }}>{selectedMetric.name}</strong>
                   </div>
                   <span
-                    style={{ color: "#4F6EF7", cursor: "pointer" }}
+                    style={{ color: "#5f8f8b", cursor: "pointer" }}
                     onClick={() => setSelectedMetric(null)}
                   >
                     Change
@@ -194,8 +194,8 @@ export default function HealthTracker() {
                       onClick={() => setSource(s)}
                       style={{
                         ...sourceBtn,
-                        background: source === s ? "#4F6EF7" : "#fff",
-                        color: source === s ? "#fff" : "#000"
+                        background: source === s ? "#5f8f8b" : "#fff",
+                        color: source === s ? "#fff" : "#1F2937"
                       }}
                     >
                       {s}
@@ -276,7 +276,7 @@ const tabBtn = {
 };
 
 const primaryBtn = {
-  background: "#4F6EF7",
+ background: "linear-gradient(135deg,#5f8f8b,#8FA6A4)",
   color: "#fff",
   border: "none",
   padding: "12px 18px",
@@ -391,7 +391,7 @@ const saveBtn = {
   padding: "12px 28px",
   borderRadius: 12,
   border: "none",
-  background: "#A5B4FC",
+  background: "linear-gradient(135deg,#5f8f8b,#8FA6A4)",
   color: "#fff",
   fontWeight: 600
 };

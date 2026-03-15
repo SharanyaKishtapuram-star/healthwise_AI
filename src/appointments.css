@@ -1,9 +1,11 @@
 .ap-root {
   padding: 40px;
   font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #F6F8FB;
 }
 
 /* HEADER */
+
 .ap-header {
   display: flex;
   justify-content: space-between;
@@ -22,7 +24,7 @@
 }
 
 .ap-primary-btn {
-  background: #4F6EF7;
+  background: linear-gradient(135deg,#5f8f8b,#8FA6A4);
   color: #fff;
   border: none;
   padding: 12px 20px;
@@ -32,6 +34,7 @@
 }
 
 /* STATS */
+
 .ap-stats-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -69,11 +72,14 @@
   font-size: 20px;
 }
 
-.ap-icon.blue { background: #E0E7FF; }
-.ap-icon.green { background: #DCFCE7; }
-.ap-icon.purple { background: #F3E8FF; }
+/* ICON COLORS MATCHING THEME */
+
+.ap-icon.blue { background: #E7F1F0; color:#5f8f8b; }
+.ap-icon.green { background: #E7F1F0; color:#5f8f8b; }
+.ap-icon.purple { background: #E7F1F0; color:#5f8f8b; }
 
 /* CARD */
+
 .ap-card {
   margin-top: 40px;
   background: #fff;
@@ -85,7 +91,7 @@
   padding: 20px 24px;
   display: flex;
   justify-content: space-between;
-  border-bottom: 1px solid #E5E7EB;
+  border-bottom: 1px solid #E2E8F0;
 }
 
 .ap-title {
@@ -104,11 +110,12 @@
 }
 
 .ap-filters .active {
-  background: #F1F5F9;
-  color: #000;
+  background: #E7F1F0;
+  color: #5f8f8b;
 }
 
 /* EMPTY STATE */
+
 .ap-empty {
   padding: 80px 0;
   text-align: center;
@@ -124,8 +131,12 @@
   margin-top: 16px;
   padding: 12px 24px;
   border-radius: 10px;
-  border: 1px solid #E5E7EB;
+  border: 1px solid #E2E8F0;
   background: #fff;
   font-weight: 600;
   cursor: pointer;
+}
+
+.ap-outline-btn:hover {
+  background: #E7F1F0;
 }
